@@ -54,10 +54,4 @@ python exercicio.py
 
 ## 📖 Sobre
 
-Este espaço serve tanto como um registro histórico do meu aprendizado contínuo quanto como uma base de consulta rápida para sintaxe, algoritmos e manipulação de dados em Python. Os exercícios anteriores foram reunidos aqui para demonstrar a evolução do código ao longo do tempo.
-
-```
-
-*(Nota: O nome do repositório estava como `Python_Fundamentals` em vez de `python-training`, por isso o comando `git clone` já foi ajustado com o link exato da página[cite: 1]).*
-
-```
+Este espaço serve tanto como um registro histórico do meu aprendizado contínuo quanto como uma base de consulta rápida para sintaxe, algoritmos e manipulação de dados em Python. O histórico de commits está disponível para consulta, à vista que apenas usei esse repositório para FUNDAMENTOS em PYTHON!
