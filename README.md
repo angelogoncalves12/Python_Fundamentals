@@ -22,12 +22,12 @@ O repositório está organizado por módulos temáticos, cobrindo desde a sintax
 Para testar os exercícios, você precisará do **Python 3** instalado na sua máquina.
 
 1. Clone o repositório:
-   ```bash
-   git clone [https://github.com/angelogoncalves12/Python_Fundamentals.git](https://github.com/angelogoncalves12/Python_Fundamentals.git)
-
+```bash
+git clone https://github.com/angelogoncalves12/Python_Fundamentals.git
 ```
 
 2. Navegue até a pasta desejada, por exemplo:
+
 ```bash
 cd Python_Fundamentals/functions
 
