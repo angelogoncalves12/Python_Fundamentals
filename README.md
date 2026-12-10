@@ -1,57 +1,53 @@
-# 🐍 Estudos em Python
+# 🐍 Python Core to Database
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Python](https://img.shields.io/badge/Python-3.10+-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-Este repositório consolida a base da minha jornada de aprendizado na linguagem **Python**. Ele foi criado a partir da unificação de vários exercícios e projetos menores para centralizar o estudo de lógica de programação, manipulação de estruturas de dados, tratamento de exceções e integração com bancos de dados.
+Repositório dedicado à consolidação prática da linguagem **Python**, cobrindo desde os fundamentos da programação estruturada e manipulação de coleções até tratamento de exceções, manipulação de arquivos e criação/operações CRUD em bancos de dados relacionais.
+
+---
 
 ## 📂 Estrutura do Repositório
 
-O repositório está organizado por módulos temáticos, cobrindo desde a sintaxe inicial até persistência de dados e tratamento de erros.
+Os módulos estão organizados de forma progressiva, partindo da base da linguagem até a camada de persistência de dados:
 
-- **`first_steps/`**: Atividades de prática inicial, tipagem dinâmica, variáveis, operadores e comandos básicos de entrada e saída.
-- **`structures/`**: Exercícios envolvendo estruturas de controle de fluxo, condicionais (`if`, `elif`, `else`) e laços de repetição (`for`, `while`).
-- **`string/`**: Manipulação, fatiamento (*slicing*), formatação e métodos nativos de cadeias de caracteres.
-- **`lists/`**: Criação, iteração, fatiamento e métodos de manipulação de listas e coleções.
-- **`functions/`**: Modularização de código, definição de funções, parâmetros, retornos e escopo de variáveis.
-- **`exception/`**: Tratamento de erros e exceções utilizando blocos `try`, `except`, `else` e `finally`.
-- **`database/`**: Práticas de persistência de dados, manipulação de arquivos e integração com banco de dados relacional (SQLite).
-- **Arquivos auxiliares (`dados.db`, `dados.txt`, `dados2.txt`)**: Bases de dados e arquivos de texto utilizados como insumo nos exercícios de leitura, escrita e consultas.
+- **`database/`**: Criação de tabelas, conexões, consultas e operações CRUD em banco de dados relacional (`SQLite`) e manipulação de arquivos de texto.
+- **`exception/`**: Tratamento de erros, validação de entradas e controle de fluxo seguro com `try`, `except`, `else` e `finally`.
+- **`functions/`**: Modularização de código, escopo de variáveis, passagem de parâmetros e retorno de valores.
+- **`lists/`**: Manipulação de listas, matrizes, fatiamento (*slicing*) e métodos de ordenação/filtragem.
+- **`string/`**: Processamento, formatação e manipulação de cadeias de caracteres.
+- **`structures/`**: Estruturas condicionais (`if`, `elif`, `else`) e laços de repetição (`for`, `while`).
+- **`first_steps/`**: Fundamentos de tipagem dinâmica, variáveis, operadores e entrada/saída padrão.
+
+---
 
 ## 🚀 Como Executar
 
-Para testar os exercícios, você precisará do **Python 3** instalado na sua máquina.
-
-1. Clone o repositório:
-```bash
-git clone https://github.com/angelogoncalves12/Python_Fundamentals.git
-```
-
-2. Navegue até a pasta desejada, por exemplo:
-
-```bash
-cd Python_Fundamentals/functions
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/angelogoncalves12/python-core-to-database.git](https://github.com/angelogoncalves12/python-core-to-database.git)
+   cd python-core-to-database
 
 ```
 
-
-3. Execute o script Python desejado (exemplo):
-* **Linux/macOS:**
+2. **Acesse o módulo desejado (exemplo):**
 ```bash
-python3 exercicio.py
+cd database
+
+```
+
+
+3. **Execute o script:**
+* **Linux / macOS:**
+```bash
+python3 nome_do_arquivo.py
 
 ```
 
 
 * **Windows:**
 ```bash
-python exercicio.py
+python nome_do_arquivo.py
 
 ```
 
-
-
-
-
-## 📖 Sobre
-
-Este espaço serve tanto como um registro histórico do meu aprendizado contínuo quanto como uma base de consulta rápida para sintaxe, algoritmos e manipulação de dados em Python. O histórico de commits está disponível para consulta, à vista que apenas usei esse repositório para FUNDAMENTOS em PYTHON!
