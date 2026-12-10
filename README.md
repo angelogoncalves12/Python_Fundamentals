@@ -25,7 +25,7 @@ Os módulos estão organizados de forma progressiva, partindo da base da linguag
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/angelogoncalves12/python-core-to-database.git](https://github.com/angelogoncalves12/python-core-to-database.git)
+   git clone https://github.com/angelogoncalves12/python-core-to-database.git
    cd python-core-to-database
 
 ```
